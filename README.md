@@ -1,5 +1,5 @@
 
-# Hi there! 👋 I'm Fahad | Lead Dev @ZenithPortz
+# Hi there! 👋 I'm Fahad | Lead Dev #ZenithPortz
 
 ![image alt](https://github.com/fadiii8/fadiii8/blob/e5f20e50835234c171732060488185f07b9b31ca/ZenithPortz_Banner.png)
 
