@@ -50,7 +50,7 @@ I am a proud member and contributor of the following development teams:
 ## 📬 Connect with Me:
 * 📱 **Telegram main channel:** [(https://t.me/infinix_authority_official)
 * 🌐 **GitHub:** [(https://github.com/fadiii8)
-* 💻 **Personal:** [ (https://t.me/fadiii8 )
+* 💻 **Personal:** [@whoisfadi](https://t.me/whoisfadi)
 ---
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=fadiii8&color=blueviolet&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
