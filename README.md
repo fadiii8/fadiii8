@@ -1,5 +1,3 @@
-![ZenithPortz](ZenithPortz_Banner.png)
-
 # Fahad
 
 Android dev. I port ROMs and make Magisk, KernelSU and LSPosed modules, mostly around Infinix and Transsion devices.
